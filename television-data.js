@@ -221,16 +221,25 @@ const televisionCatalogue = {
       ]
     },
     "production": {
-      "src": "assets/television-stills/paralia-karachalios.webp",
-      "width": 1400,
-      "height": 988,
+      "src": "assets/television-stills/paralia-karachalios-3.webp",
+      "width": 800,
+      "height": 337,
       "alt": {
-        "el": "Ο Ανδρέας Καραχάλιος δίπλα σε ένα δέντρο",
-        "en": "Andreas Karachalios beside a tree"
+        "el": "Ο Ανδρέας Καραχάλιος στο γραφείο του",
+        "en": "Andreas Karachalios at his desk"
       },
-      "thumbnail": "assets/work-thumbnails/television-paralia.webp"
+      "thumbnail": "assets/television-stills/paralia-karachalios-3.webp"
     },
     "gallery": [
+      {
+        "src": "assets/television-stills/paralia-karachalios.webp",
+        "width": 1400,
+        "height": 988,
+        "alt": {
+          "el": "Ο Ανδρέας Καραχάλιος δίπλα σε ένα δέντρο",
+          "en": "Andreas Karachalios beside a tree"
+        }
+      },
       {
         "src": "assets/television-stills/paralia-karachalios-2.webp",
         "width": 1280,
@@ -238,15 +247,6 @@ const televisionCatalogue = {
         "alt": {
           "el": "Ο Ανδρέας Καραχάλιος συνομιλεί με μια γυναίκα",
           "en": "Andreas Karachalios talks with a woman"
-        }
-      },
-      {
-        "src": "assets/television-stills/paralia-karachalios-3.webp",
-        "width": 800,
-        "height": 337,
-        "alt": {
-          "el": "Ο Ανδρέας Καραχάλιος στο γραφείο του",
-          "en": "Andreas Karachalios at his desk"
         }
       },
       {
