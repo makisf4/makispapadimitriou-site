@@ -140,7 +140,7 @@ const theatreCatalogue = {
   "baby-reindeer": {
     "el": {
       "title": "Μικρό Ταρανδάκι (Baby Reindeer)",
-      "year": "2025/26",
+      "year": "2025",
       "author": "Richard Gadd",
       "director": "Μάκης Παπαδημητρίου",
       "venue": "Θέατρο Ιλίσια–Βολανάκης",
@@ -183,7 +183,7 @@ const theatreCatalogue = {
     },
     "en": {
       "title": "Baby Reindeer",
-      "year": "2025/26",
+      "year": "2025",
       "author": "Richard Gadd",
       "director": "Makis Papadimitriou",
       "venue": "Ilisia–Volanakis Theatre",
