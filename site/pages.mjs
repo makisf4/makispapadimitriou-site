@@ -4,7 +4,6 @@ import { absolute, copy, escapeHtml as esc, icon } from './layout.mjs';
 
 const originals = JSON.parse(readFileSync(new URL('./content/pages.json', import.meta.url), 'utf8'));
 const imdb = 'https://www.imdb.com/name/nm2810482/';
-const pressPhoto = '/assets/portfolio-previews/headshot-portrait-726.webp';
 const highlights = [['cinema', 'suntan'], ['cinema', 'utopolis'], ['theatre', 'endgame'], ['television', 'paralia']];
 const rootAssets = html => html.replaceAll(/(?<=["\s])assets\//g, '/assets/');
 
@@ -50,11 +49,9 @@ ${rootAssets(originals[lang].hero)}
 function biography(lang) {
   const l = copy[lang];
   const p = originals[lang];
-  const portrait = rootAssets(p.portrait).replace('href="/assets/makis-papadimitriou-10thita.jpg" download', `href="${pressPhoto}" download`);
-  const tail = p.dialog.replace('class="lightbox-download" download', `class="lightbox-download" href="${pressPhoto}" download`);
   return {
     lang, page: 'bio', title: `${l.bio} — ${l.person}`, description: l.bioDescription,
-    scripts: ['portrait-viewer.js'], structured: person(lang), tail,
+    scripts: ['portrait-viewer.js'], structured: person(lang), tail: p.dialog,
     body: `<main id="main" class="shell full-bio biography">
   <div class="full-bio-intro">
     <p class="eyebrow"><span></span> ${l.person}</p><h1>${l.bio}</h1>
@@ -62,7 +59,7 @@ function biography(lang) {
     ${['training', 'career', 'awards'].map(section => `<section class="bio-subsection"><h2>${l[section]}</h2><p>${p[section]}</p></section>`).join('\n    ')}
     <p><a href="${imdb}" rel="me noopener">${l.imdb}</a></p>
   </div>
-  ${portrait}
+  ${rootAssets(p.portrait)}
 </main>`,
   };
 }

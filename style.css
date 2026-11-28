@@ -258,17 +258,6 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
   font-size: 1.04rem;
 }
 .headshot-open:is(:hover, :focus-visible) .headshot-expand { background: var(--accent-block); color: var(--on-accent); }
-.headshot-actions a, .lightbox-download {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  min-height: 2.75rem;
-  color: var(--accent);
-  font-size: .88rem;
-  font-weight: 600;
-  text-decoration-color: transparent;
-}
-.headshot-actions a:is(:hover, :focus-visible), .lightbox-download:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 
 .headshot-dialog {
   width: min(100% - 1.5rem, 37rem);
@@ -296,7 +285,6 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
 }
 .lightbox-close:hover { border-color: var(--accent); }
 .headshot-full { width: 100%; height: auto; max-height: min(70vh, 70dvh); display: block; object-fit: contain; background: #0d0a0a; }
-.lightbox-download { justify-self: start; }
 
 .work-page .full-bio-intro { padding-block: clamp(1rem, 3vw, 2.6rem); }
 

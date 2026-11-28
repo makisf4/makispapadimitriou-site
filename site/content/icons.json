@@ -1,6 +1,5 @@
 {
   "ui-arrow-up-right": "<symbol id=\"ui-arrow-up-right\" viewBox=\"0 0 24 24\">\n    <path d=\"M7 7h10v10\" />\n    <path d=\"M7 17 17 7\" />\n  </symbol>",
-  "ui-download": "<symbol id=\"ui-download\" viewBox=\"0 0 24 24\">\n    <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" />\n    <polyline points=\"7 10 12 15 17 10\" />\n    <line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\" />\n  </symbol>",
   "ui-maximize-2": "<symbol id=\"ui-maximize-2\" viewBox=\"0 0 24 24\">\n    <polyline points=\"15 3 21 3 21 9\" />\n    <polyline points=\"9 21 3 21 3 15\" />\n    <line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\" />\n    <line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\" />\n  </symbol>",
   "ui-x": "<symbol id=\"ui-x\" viewBox=\"0 0 24 24\">\n    <path d=\"M18 6 6 18\" />\n    <path d=\"m6 6 12 12\" />\n  </symbol>",
   "ui-chevron-left": "<symbol id=\"ui-chevron-left\" viewBox=\"0 0 24 24\">\n    <path d=\"m15 18-6-6 6-6\" />\n  </symbol>",
