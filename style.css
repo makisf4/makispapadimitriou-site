@@ -80,7 +80,7 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
   grid-template: "thumbnail thumbnail thumbnail" "title title title" "year details arrow"
     / auto minmax(0, 1fr) auto;
   align-content: start;
-  align-items: baseline;
+  align-items: start;
   gap: .55rem .7rem;
   height: 100%;
   padding-block-end: 1rem;
@@ -100,7 +100,7 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
   line-height: 1.24;
   overflow-wrap: anywhere;
 }
-.work-row::before, .work-thumbnail {
+.work-row:not(:has(.work-thumbnail))::before, .work-thumbnail {
   grid-area: thumbnail;
   display: block;
   width: 100%;
@@ -108,8 +108,8 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
   aspect-ratio: 16 / 10;
   background: var(--surface);
 }
-.work-row::before { content: ""; }
-.work-thumbnail { z-index: 0; object-fit: cover; }
+.work-row:not(:has(.work-thumbnail))::before { content: ""; }
+.work-thumbnail { object-fit: cover; }
 .work-thumbnail.preserve-frame { object-fit: contain; }
 .work-row .credit-author {
   grid-area: author;
@@ -131,7 +131,11 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
   .work-page .full-bio-credits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 34rem) {
-  .work-page .full-bio-credits { grid-template-columns: minmax(0, 1fr); }
+  .work-page .full-bio-credits {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.35rem;
+  }
+  .work-row { height: auto; }
 }
 
 .site-footer { display: flex; justify-content: space-between; align-items: center; gap: .3rem 1rem; flex-wrap: wrap; border-top: 1px solid var(--line); padding-block: .2rem; font-size: .9rem; }
