@@ -363,7 +363,6 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   border-bottom: 1px solid var(--line);
   scroll-margin-block-start: 1rem;
 }
-.editorial-triptych figure { display: grid; grid-template-rows: auto 1fr; }
 .editorial-triptych img {
   display: block;
   width: 100%;
@@ -372,52 +371,13 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   object-fit: cover;
   background: var(--surface);
 }
-.editorial-still-utopolis img { object-position: 56% center; }
-.editorial-still-suntan img { object-position: 63% center; }
-.editorial-triptych figcaption {
-  display: flex;
-  justify-content: center;
-  align-items: start;
-  padding-inline: .22rem;
-  text-align: center;
-}
-.editorial-triptych figcaption a {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  column-gap: .4rem;
-  min-height: 2.75rem;
-  font-size: .8rem;
-  text-decoration-color: transparent;
-}
-.editorial-still figcaption a { color: var(--muted); }
-.editorial-triptych figcaption a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
-
-.editorial-intro {
-  padding: clamp(2.4rem, 6vw, 5.5rem) clamp(0rem, 5vw, 5.25rem);
-}
-.editorial-intro-copy { max-width: 66ch; }
-.editorial-intro h2, .portfolio-work h2 {
+.editorial-still-utopolis { object-position: 56% center; }
+.editorial-still-suntan { object-position: 63% center; }
+.portfolio-work h2 {
   font-size: clamp(2rem, 4.15vw, 3.4rem);
   letter-spacing: -.04em;
 }
-.editorial-intro p {
-  margin-top: 1.15rem;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.55vw, 1.115rem);
-  line-height: 1.7;
-}
-.editorial-biography {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  min-height: 2.75rem;
-  margin-top: .65rem;
-  color: var(--accent);
-  font-weight: 650;
-}
-
-.portfolio-work { padding-block: 0 clamp(2.5rem, 5vw, 4.5rem); }
+.portfolio-work { padding-block: clamp(2.4rem, 6vw, 5.5rem) clamp(2.5rem, 5vw, 4.5rem); }
 .portfolio-work h2 { margin-bottom: 1.35rem; }
 .portfolio-grid { display: grid; border-top: 1px solid var(--line); }
 .portfolio-card {
@@ -442,11 +402,9 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   .editorial-header { flex-wrap: wrap; }
   .editorial-header a, .editorial-header [aria-current] { min-height: 2.75rem; }
   .editorial-triptych { --portrait-ratio: .65; }
-  .editorial-intro { padding-inline: 0; }
 }
 
 @media (max-width: 32rem) {
   .editorial-header { gap: 0 .6rem; font-size: .8rem; }
   .editorial-header nav { column-gap: .75rem; }
-  .editorial-triptych figcaption a { font-size: .74rem; column-gap: .2rem; }
 }
