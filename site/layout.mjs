@@ -23,7 +23,7 @@ export const copy = {
     about: { cinema: 'Σχετικά με την ταινία', theatre: 'Σχετικά με την παράσταση', television: 'Σχετικά με τη σειρά' },
     pagination: { cinema: 'Πλοήγηση ταινιών', theatre: 'Πλοήγηση παραστάσεων', television: 'Πλοήγηση σειρών' },
     prev: 'Προηγούμενο έργο', next: 'Επόμενο έργο', imdb: 'Προβολή στο IMDb', source: 'Πηγή',
-    directed: 'σκην.', translated: 'μτφρ. και σκην.', missing: 'Η σελίδα δεν βρέθηκε',
+    directed: 'σκην.', directedFull: 'σκηνοθεσία', collectiveDirection: 'ομαδική σκηνοθεσία', translated: 'μτφρ. και σκην.', missing: 'Η σελίδα δεν βρέθηκε',
   },
   en: {
     person: 'Makis Papadimitriou', job: ['Actor', 'Director'], home: 'Home', cinema: 'Cinema', theatre: 'Theatre',
@@ -45,7 +45,7 @@ export const copy = {
     about: { cinema: 'About the film', theatre: 'About the production', television: 'About the series' },
     pagination: { cinema: 'Film navigation', theatre: 'Production navigation', television: 'Series navigation' },
     prev: 'Previous work', next: 'Next work', imdb: 'View on IMDb', source: 'Source',
-    directed: 'dir.', translated: 'trans. and dir.', missing: 'Page not found',
+    directed: 'dir.', directedFull: 'directed by', collectiveDirection: 'collective direction', translated: 'trans. and dir.', missing: 'Page not found',
   },
 };
 const icons = JSON.parse(readFileSync(new URL('./content/icons.json', import.meta.url), 'utf8'));
@@ -97,6 +97,8 @@ export function layout(info, styles) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eeeee5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c2420">
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
 <link rel="canonical" href="${current}">

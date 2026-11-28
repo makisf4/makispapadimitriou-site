@@ -1232,6 +1232,7 @@ const filmCatalogue = {
     }
   },
   "lila": {
+    "listingDirection": "full",
     "year": 2022,
     "imdbId": "tt22671938",
     "minutes": 17,

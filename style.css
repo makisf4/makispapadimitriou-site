@@ -461,7 +461,7 @@ html:has(.editorial-home) { scroll-behavior: auto; }
 .category-links { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; }
 .bio-subsection { margin-block: 1.1rem; }
 .bio-subsection h2 { margin-block-end: .35rem; font-size: clamp(1.25rem, 2vw, 1.65rem); }
-.contact-status:empty { display: none; }
+.contact-status:empty { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .contact-form button:disabled { opacity: .7; cursor: wait; }
 [data-detail-navigation] { touch-action: pan-y pinch-zoom; }
 

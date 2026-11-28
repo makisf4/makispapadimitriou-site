@@ -138,6 +138,7 @@ const theatreCatalogue = {
     ]
   },
   "baby-reindeer": {
+    "listingDirection": "translated",
     "el": {
       "title": "Μικρό Ταρανδάκι (Baby Reindeer)",
       "year": "2025",
@@ -240,6 +241,7 @@ const theatreCatalogue = {
     }
   },
   "39-steps": {
+    "listingDirection": "translated",
     "el": {
       "title": "Τα 39 Σκαλοπάτια",
       "year": "2024–2025",
@@ -1142,6 +1144,7 @@ const theatreCatalogue = {
     ]
   },
   "medea": {
+    "omitListingAuthor": true,
     "el": {
       "title": "Μήδεια του Μποστ",
       "year": "2019",
@@ -3134,6 +3137,7 @@ const theatreCatalogue = {
     ]
   },
   "the-author": {
+    "listingDirection": "collective",
     "el": {
       "title": "Ο Συγγραφέας",
       "year": "2011/12",

@@ -8,17 +8,15 @@ const mediaSizes = '(max-width: 43rem) calc(100vw - 2rem), (max-width: 70rem) 41
 export function listRow(lang, category, slug, work) {
   const l = copy[lang];
   const local = work[lang];
-  const translation = local.crew?.some(([label, person]) =>
-    label === (lang === 'el' ? 'Μετάφραση' : 'Translation') && person === local.director);
-  const directorPrefix = category === 'theatre' && translation ? l.translated : l.directed;
-  const director = local.director && `${directorPrefix} ${local.director}`;
-  const credit = slug === 'the-author'
-    ? `${lang === 'el' ? 'ομαδική σκηνοθεσία' : 'collective direction'}, ${local.venue}`
-    : [director, local.venue].filter(Boolean).join(', ');
+  const prefix = { full: l.directedFull, translated: l.translated }[work.listingDirection] ?? l.directed;
+  const director = work.listingDirection === 'collective'
+    ? l.collectiveDirection
+    : local.director && prefix + ' ' + local.director;
+  const credit = [director, local.venue].filter(Boolean).join(', ');
   const photo = cardImage(work);
   const frame = photo && (photo.width / photo.height < 1.25 || photo.width / photo.height > 2);
   const thumbnail = photo ? `<img src="/${esc(photo.thumbnail ?? photo.src)}" alt="" width="640" height="400" loading="lazy" decoding="async" class="work-thumbnail${frame ? ' preserve-frame' : ''}">` : '';
-  return `<li id="${esc(slug)}"><a class="film-link work-row${photo ? '' : ' no-thumbnail'}" href="${route(lang, category, slug)}">${thumbnail}<strong>${esc(local.title)}</strong>${local.author && slug !== 'medea' ? ` <span class="credit-author">${esc(local.author)}</span>` : ''} <span class="credit-year">${esc(local.year ?? work.year)}</span> <span class="credit-details">${esc(credit)}</span> <span class="credit-arrow" aria-hidden="true">${icon('arrow-right')}</span></a></li>`;
+  return `<li id="${esc(slug)}"><a class="film-link work-row${photo ? '' : ' no-thumbnail'}" href="${route(lang, category, slug)}">${thumbnail}<strong>${esc(local.title)}</strong>${local.author && !work.omitListingAuthor ? ` <span class="credit-author">${esc(local.author)}</span>` : ''} <span class="credit-year">${esc(local.year ?? work.year)}</span> <span class="credit-details">${esc(credit)}</span> <span class="credit-arrow" aria-hidden="true">${icon('arrow-right')}</span></a></li>`;
 }
 
 export function listPage(lang, page) {
