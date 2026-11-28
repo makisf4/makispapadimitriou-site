@@ -97,16 +97,26 @@ const theatreCatalogue = {
       ]
     },
     "production": {
-      "src": "assets/theatre-stills/endgame-0131.webp",
+      "src": "assets/theatre-stills/endgame-production.jpg",
       "width": 1200,
-      "height": 1800,
-      "alt": {
-        "el": "Δύο ηθοποιοί σε ξύλινα βαρέλια, με τον έναν σε πρώτο πλάνο",
-        "en": "Two actors in wooden barrels, one in the foreground"
-      },
-      "thumbnail": "assets/work-thumbnails/theatre-endgame-0131.webp"
+      "height": 800,
+      "thumbnail": "assets/work-thumbnails/theatre-endgame.webp"
+    },
+    "portrait": {
+      "src": "assets/theatre-stills/endgame-portrait.jpg",
+      "width": 1200,
+      "height": 800
     },
     "gallery": [
+      {
+        "src": "assets/theatre-stills/endgame-0131.webp",
+        "width": 1200,
+        "height": 1800,
+        "alt": {
+          "el": "Δύο ηθοποιοί σε ξύλινα βαρέλια, με τον έναν σε πρώτο πλάνο",
+          "en": "Two actors in wooden barrels, one in the foreground"
+        }
+      },
       {
         "src": "assets/theatre-stills/endgame-0171.webp",
         "width": 1800,
@@ -124,16 +134,6 @@ const theatreCatalogue = {
           "el": "Ένας ηθοποιός φορά γυαλιά και ένας δεύτερος κρατά ξυπνητήρι",
           "en": "One actor wears goggles while another holds an alarm clock"
         }
-      },
-      {
-        "src": "assets/theatre-stills/endgame-production.jpg",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "assets/theatre-stills/endgame-portrait.jpg",
-        "width": 1200,
-        "height": 800
       }
     ]
   },
