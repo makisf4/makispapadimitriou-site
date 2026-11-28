@@ -393,6 +393,49 @@ const filmCatalogue = {
       "height": 750
     }
   },
+  "pity": {
+    "year": 2018,
+    "imdbId": "tt6746304",
+    "minutes": 97,
+    "el": {
+      "title": "Οίκτος",
+      "director": "Μπάμπης Μακρίδης",
+      "format": "Ταινία μεγάλου μήκους",
+      "country": "Ελλάδα, Πολωνία",
+      "role": "Ιδιοκτήτης καθαριστηρίου",
+      "synopsis": "Όταν η γυναίκα του ξυπνά από το κώμα, ένας δικηγόρος στερείται τη συμπόνια που είχε συνηθίσει. Για να την ξανακερδίσει, καταφεύγει σε όλο και πιο περίπλοκα τεχνάσματα.",
+      "cast": [
+        "Γιάννης Δρακόπουλος",
+        "Εύη Σαουλίδου",
+        "Μάκης Παπαδημητρίου",
+        "Νότα Τσερνιάφσκι",
+        "Νίκος Καραθάνος"
+      ],
+      "selection": "Παγκόσμια πρεμιέρα στο Φεστιβάλ Sundance"
+    },
+    "en": {
+      "title": "Pity",
+      "director": "Babis Makridis",
+      "format": "Feature film",
+      "country": "Greece, Poland",
+      "role": "Dry cleaner owner",
+      "synopsis": "When his wife wakes from a coma, a lawyer finds himself missing the sympathy he had grown used to. He resorts to increasingly elaborate schemes to win it back.",
+      "cast": [
+        "Yannis Drakopoulos",
+        "Evi Saoulidou",
+        "Makis Papadimitriou",
+        "Nota Tserniafski",
+        "Nikos Karathanos"
+      ],
+      "selection": "World premiere at the Sundance Film Festival"
+    },
+    "cover": {
+      "src": "assets/film-stills/pity-imdb.jpg",
+      "width": 833,
+      "height": 1200,
+      "thumbnail": "assets/work-thumbnails/film-pity.webp"
+    }
+  },
   "do-it-yourself": {
     "year": 2017,
     "imdbId": "tt6235414",
@@ -924,6 +967,49 @@ const filmCatalogue = {
       "thumbnail": "assets/work-thumbnails/film-unfair-world.webp"
     }
   },
+  "ap-ta-kokala-vgalmena": {
+    "year": 2011,
+    "imdbId": "tt1838452",
+    "minutes": 88,
+    "el": {
+      "title": "Απ’ τα κόκαλα βγαλμένα",
+      "director": "Σωτήρης Γκορίτσας",
+      "format": "Ταινία μεγάλου μήκους",
+      "country": "Ελλάδα",
+      "role": "Διονύσης",
+      "synopsis": "Ο νεαρός ειδικευόμενος ορθοπεδικός Γιώργος Σπυράτος πιάνει δουλειά στο νοσοκομείο «Άγιοι Πάντες». Εκεί έρχεται αντιμέτωπος με τους παραλογισμούς της γραφειοκρατίας της δημόσιας υγείας.",
+      "cast": [
+        "Αργύρης Ξάφης",
+        "Δημήτρης Ήμελλος",
+        "Άννα Κουτσαφτίκη",
+        "Στέλιος Μάινας",
+        "Μάκης Παπαδημητρίου"
+      ],
+      "selection": "Βραβείο Orpheus καλύτερης ταινίας μεγάλου μήκους στο Φεστιβάλ Ελληνικού Κινηματογράφου του Λος Άντζελες"
+    },
+    "en": {
+      "title": "Welcome to All Saints",
+      "director": "Sotiris Goritsas",
+      "format": "Feature film",
+      "country": "Greece",
+      "role": "Dionysis",
+      "synopsis": "Young orthopaedic resident Giorgos Spyratos takes a job at All Saints Hospital, where he encounters the absurd bureaucracy of the public healthcare system.",
+      "cast": [
+        "Argyris Xafis",
+        "Dimitris Imellos",
+        "Anna Koutsafiki",
+        "Stelios Mainas",
+        "Makis Papadimitriou"
+      ],
+      "selection": "Orpheus Award for Best Feature at the Los Angeles Greek Film Festival"
+    },
+    "cover": {
+      "src": "assets/film-stills/ap-ta-kokala-vgalmena-imdb.jpg",
+      "width": 848,
+      "height": 1200,
+      "thumbnail": "assets/work-thumbnails/film-ap-ta-kokala-vgalmena.webp"
+    }
+  },
   "charisma": {
     "year": 2010,
     "imdbId": "tt1620772",
@@ -965,6 +1051,47 @@ const filmCatalogue = {
       "src": "assets/film-stills/charisma.jpg",
       "width": 1500,
       "height": 937
+    }
+  },
+  "parees": {
+    "year": 2007,
+    "imdbId": "tt1144511",
+    "minutes": 85,
+    "el": {
+      "title": "Παρέες",
+      "director": "Σωτήρης Γκορίτσας",
+      "format": "Ταινία μεγάλου μήκους",
+      "country": "Ελλάδα",
+      "role": "Ζήσης",
+      "synopsis": "Δύο ζευγάρια από την Αθήνα κάνουν διακοπές στο Πήλιο. Όταν βρίσκουν έναν άγνωστο νεκρό στην αυλή τους, οι υποψίες των ντόπιων στρέφονται εναντίον τους και μυστικά της παρέας έρχονται στο φως.",
+      "cast": [
+        "Ιεροκλής Μιχαηλίδης",
+        "Μαρία Πρωτόπαππα",
+        "Βαγγέλης Μουρίκης",
+        "Λένα Κιτσοπούλου",
+        "Μάκης Παπαδημητρίου"
+      ]
+    },
+    "en": {
+      "title": "Parees",
+      "director": "Sotiris Goritsas",
+      "format": "Feature film",
+      "country": "Greece",
+      "role": "Zisis",
+      "synopsis": "Two couples from Athens are on holiday in Pelion. When they find a stranger dead in their garden, the locals grow suspicious and secrets among the friends come to light.",
+      "cast": [
+        "Ieroklis Michaelidis",
+        "Maria Protopappa",
+        "Vangelis Mourikis",
+        "Lena Kitsopoulou",
+        "Makis Papadimitriou"
+      ]
+    },
+    "cover": {
+      "src": "assets/film-stills/parees-imdb.jpg",
+      "width": 840,
+      "height": 1200,
+      "thumbnail": "assets/work-thumbnails/film-parees.webp"
     }
   },
   "common-quiet-hours": {
