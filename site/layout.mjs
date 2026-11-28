@@ -30,7 +30,7 @@ export const copy = {
     television: 'Television', bio: 'Biography', contact: 'Contact', skip: 'Skip to content', nav: 'Main navigation',
     language: 'Home and language', menu: 'Main menu', top: 'Back to top', finn: 'Website created by Finn Productions',
     selected: 'Selected credits', categories: 'Categories', awards: 'Awards',
-    training: 'Training', career: 'Career', intro: 'Makis Papadimitriou is an actor and director. Since 2002 he has appeared in theatre productions, feature films, short films and television series.',
+    training: 'Training', career: 'Career', intro: 'Makis Papadimitriou is an actor and director. Since 2002 he has appeared in various theatre productions, feature films, short films and television series.',
     awardsShort: 'Hellenic Film Academy Award for Best Actor, Dimitris Horn Award and Hellenic Association of Theatre and Film Critics Award.',
     contactLink: 'Contact Makis Papadimitriou',
     homeDescription: 'Makis Papadimitriou is a Greek actor and director. Selected films, theatre productions, television work and biography.',
