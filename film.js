@@ -107,7 +107,7 @@ document.documentElement.lang = language;
 setText('skip-link', labels.skip);
 setText('film-cinema', labels.cinema);
 setText('footer-home', labels.menu);
-elements['footer-home'].href = english ? 'index-en.html' : 'index.html';
+elements['footer-home'].href = english ? 'index.html' : 'index-el.html';
 setText('header-home', labels.categoryHome);
 elements['header-home'].href = elements['footer-home'].href;
 setText('film-category-home', labels.categoryHome);

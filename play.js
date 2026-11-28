@@ -136,7 +136,7 @@ elements['category-home'].textContent = labels.categoryHome;
 elements['category-home'].href = categoryUrl;
 elements['category-home'].setAttribute('aria-label', labels[category] + ' · ' + labels.categoryHome);
 elements['footer-home'].textContent = labels.menu;
-elements['footer-home'].href = 'index' + suffix + '.html';
+elements['footer-home'].href = english ? 'index.html' : 'index-el.html';
 elements['header-home'].textContent = labels.categoryHome;
 elements['header-home'].href = elements['footer-home'].href;
 for (const [code, name] of [['el', 'Ελληνικά'], ['en', 'English']]) {
