@@ -425,3 +425,38 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   .editorial-header { gap: 0 .6rem; font-size: .8rem; }
   .editorial-header nav { column-gap: .75rem; }
 }
+
+.contact-page { display: flex; flex-direction: column; min-height: 100vh; }
+.contact-content { padding-block: clamp(2rem, 7vw, 5rem); }
+.contact-content h1 { font-size: clamp(2.35rem, 6vw, 4.5rem); letter-spacing: -.04em; }
+.contact-page .site-footer { margin-block-start: auto; }
+.contact-form { display: grid; gap: 1.2rem; max-width: 42rem; margin-block-start: 1.7rem; }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+.contact-field { display: grid; gap: .35rem; }
+.contact-field label { font-weight: 600; }
+.contact-field :is(input, textarea) {
+  width: 100%;
+  padding: .65rem .75rem;
+  border: 1px solid var(--muted);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--paper);
+  font: inherit;
+}
+.contact-field textarea { resize: vertical; }
+.contact-form button {
+  justify-self: start;
+  min-height: 2.75rem;
+  padding: .65rem 1.05rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.contact-form button:hover { background: var(--paper); }
+
+@media (max-width: 32rem) {
+  .contact-fields { grid-template-columns: 1fr; }
+}

@@ -22,6 +22,7 @@ const labels = english ? {
   theatre: 'Theatre',
   television: 'Television',
   bio: 'Biography',
+  contact: 'Contact',
   pagination: 'Film navigation',
   previous: 'Previous',
   next: 'Next',
@@ -49,6 +50,7 @@ const labels = english ? {
   theatre: 'Θέατρο',
   television: 'Τηλεόραση',
   bio: 'Βιογραφικό',
+  contact: 'Επικοινωνία',
   pagination: 'Πλοήγηση ταινιών',
   previous: 'Προηγούμενη',
   next: 'Επόμενη',
@@ -114,7 +116,7 @@ setText('film-category-home', labels.categoryHome);
 elements['film-category-home'].href = cinemaUrl;
 elements['film-category-home'].setAttribute('aria-label', `${labels.cinema} · ${labels.categoryHome}`);
 elements['film-cinema'].href = `${cinemaUrl}${film ? '#' + slug : ''}`;
-for (const page of ['theatre', 'television', 'bio']) {
+for (const page of ['theatre', 'television', 'bio', 'contact']) {
   setText(`film-${page}`, labels[page]);
   elements[`film-${page}`].href = `${page}${english ? '-en' : ''}.html`;
 }

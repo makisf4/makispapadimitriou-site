@@ -21,6 +21,7 @@ const labels = english ? {
   theatre: 'Theatre',
   television: 'Television',
   bio: 'Biography',
+  contact: 'Contact',
   pagination: television ? 'Series navigation' : 'Production navigation',
   prev: 'Previous',
   next: 'Next',
@@ -51,6 +52,7 @@ const labels = english ? {
   theatre: 'Θέατρο',
   television: 'Τηλεόραση',
   bio: 'Βιογραφικό',
+  contact: 'Επικοινωνία',
   pagination: television ? 'Πλοήγηση σειρών' : 'Πλοήγηση παραστάσεων',
   prev: 'Προηγούμενη',
   next: 'Επόμενη',
@@ -125,7 +127,7 @@ elements['skip-link'].textContent = labels.skip;
 elements['main-navigation'].setAttribute('aria-label', labels.navigation);
 elements.language.setAttribute('aria-label', labels.language);
 const categoryUrl = category + suffix + '.html';
-for (const id of ['cinema', 'theatre', 'television', 'bio']) {
+for (const id of ['cinema', 'theatre', 'television', 'bio', 'contact']) {
   const link = elements[id];
   link.textContent = labels[id];
   link.href = id + suffix + '.html' + (id === category && play ? '#' + slug : '');
