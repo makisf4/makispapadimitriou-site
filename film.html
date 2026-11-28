@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta id="work-description" name="description" content="Κινηματογραφικό έργο με τον Μάκη Παπαδημητρίου. Ρόλος, σύνοψη, φωτογραφίες και συντελεστές.">
+  <meta name="theme-color" content="#eeeee5">
+  <meta property="og:type" content="website">
+  <meta id="work-social-title" property="og:title" content="Σινεμά — Μάκης Παπαδημητρίου">
+  <meta id="work-social-description" property="og:description" content="Κινηματογραφικό έργο με τον Μάκη Παπαδημητρίου. Ρόλος, σύνοψη, φωτογραφίες και συντελεστές.">
+  <meta id="work-social-image" property="og:image" content="assets/makis-papadimitriou-10thita.jpg">
+  <title>Σινεμά — Μάκης Παπαδημητρίου</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="film-data.js?v=9" defer></script>
+  <script src="detail-navigation.js" defer></script>
+  <script src="film.js?v=10" defer></script>
+</head>
+<body class="film-page">
+  <a class="skip" href="#main" id="skip-link">Μετάβαση στο περιεχόμενο</a>
+  <header class="masthead shell">
+    <nav class="main-navigation" id="film-navigation" aria-label="Κύρια πλοήγηση">
+      <a id="film-cinema" href="cinema.html" aria-current="true">Σινεμά</a>
+      <a id="film-theatre" href="theatre.html">Θέατρο</a>
+      <a id="film-television" href="television.html">Τηλεόραση</a>
+      <a id="film-bio" href="bio.html">Βιογραφικό</a>
+    </nav>
+    <nav class="language-switch" id="film-language" aria-label="Γλώσσα"></nav>
+  </header>
+
+  <main id="main" class="shell film-detail">
+    <noscript><p>Για να διαβάσεις τα στοιχεία της ταινίας, χρειάζεται να ενεργοποιήσεις τη JavaScript. <a href="cinema.html">Επιστροφή στο Σινεμά</a>.</p></noscript>
+    <article id="film-content" hidden>
+      <header class="film-heading">
+        <div>
+          <p class="eyebrow" id="film-format"></p>
+          <h1><span id="film-title"></span> <span class="production-year" id="film-title-year" hidden></span></h1>
+        </div>
+        <nav id="film-pagination" class="film-pagination" aria-label="Πλοήγηση ταινιών">
+          <a id="film-previous" rel="prev" hidden><span class="film-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-chevron-left"></use></svg></span> <span id="film-previous-label"></span></a>
+          <a id="film-category-home" class="category-home" href="cinema.html">Αρχική</a>
+          <a id="film-next" rel="next" hidden><span id="film-next-label"></span> <span class="film-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-chevron-right"></use></svg></span></a>
+        </nav>
+      </header>
+      <div class="film-layout">
+        <div id="film-media" class="film-media" hidden>
+          <figure id="film-cover" class="film-still" hidden>
+            <a id="film-cover-link"><img id="film-cover-image" alt=""><span class="film-cover-action"><span id="film-cover-action"></span> <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></span></span></a>
+            <figcaption id="film-cover-source"></figcaption>
+          </figure>
+          <figure id="film-still" class="film-still" hidden>
+            <img id="film-still-image" alt="">
+          </figure>
+        </div>
+        <div class="film-information">
+          <dl class="film-facts" id="film-facts"></dl>
+          <p id="film-imdb" class="film-imdb" hidden><a id="film-imdb-link"><span id="film-imdb-action"></span> <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></span></a></p>
+          <section id="film-synopsis" class="film-synopsis" aria-labelledby="film-synopsis-title" hidden>
+            <h2 id="film-synopsis-title">Σχετικά με την ταινία</h2>
+            <p id="film-summary"></p>
+          </section>
+          <section id="film-cast" class="film-cast" aria-labelledby="film-cast-title" hidden>
+            <h2 id="film-cast-title">Ηθοποιοί</h2>
+            <p id="film-cast-names"></p>
+          </section>
+        </div>
+      </div>
+    </article>
+    <p id="film-error" hidden>Η ταινία δεν βρέθηκε.</p>
+  </main>
+  <footer class="shell site-footer">
+    <div class="footer-links"><a id="footer-home" href="index.html">Αρχικό μενού</a></div>
+  </footer>
+<svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="ui-arrow-up-right" viewBox="0 0 24 24">
+    <path d="M7 7h10v10" />
+    <path d="M7 17 17 7" />
+  </symbol>
+  <symbol id="ui-chevron-left" viewBox="0 0 24 24">
+    <path d="m15 18-6-6 6-6" />
+  </symbol>
+  <symbol id="ui-chevron-right" viewBox="0 0 24 24">
+    <path d="m9 18 6-6-6-6" />
+  </symbol>
+</svg>
+</body>
+</html>
