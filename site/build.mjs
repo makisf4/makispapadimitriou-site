@@ -32,7 +32,7 @@ function hashedStyle(name) {
   write(path, contents);
   return '/' + path;
 }
-const styles = { main: hashedStyle('style'), fonts: hashedStyle('fonts') };
+const styles = { main: hashedStyle('style') };
 const responsive = buildImages(root, output);
 const sitemap = [];
 
@@ -52,11 +52,11 @@ for (const lang of languages) {
   }
 }
 for (const [legacy, target] of Object.entries(legacyPages)) {
-  write(legacy || 'index.html', redirect(target, target.split('/')[1]));
+  write(legacy || 'index.html', redirect(target, target.split('/')[1], styles.main));
 }
-write('film.html', workRedirect(true));
-write('play.html', workRedirect(false));
-write('404.html', notFound().replace('</head>', `<link rel="stylesheet" href="${styles.fonts}"><link rel="stylesheet" href="${styles.main}"><link rel="icon" href="/favicon.ico"></head>`));
+write('film.html', workRedirect(true, styles.main));
+write('play.html', workRedirect(false, styles.main));
+write('404.html', notFound().replace('</head>', `<link rel="stylesheet" href="${styles.main}"><link rel="icon" href="/favicon.ico"></head>`));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${absolute('/sitemap.xml')}\n`);
 verifySite(output);

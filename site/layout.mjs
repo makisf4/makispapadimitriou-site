@@ -88,7 +88,6 @@ export function layout(info, styles) {
   const other = lang === 'en' ? 'el' : 'en';
   const locale = { en: 'en_US', el: 'el_GR' };
   const alternates = [...languages, 'x-default'].map(code => `<link rel="alternate" hreflang="${code}" href="${absolute(route(code === 'x-default' ? 'en' : code, page, slug))}">`).join('\n');
-  const fontPreloads = ['noto-sans', 'noto-serif-display'].map(font => `<link rel="preload" href="/assets/fonts/${font}-${lang === 'el' ? 'greek' : 'latin'}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
   const size = imageSize ?? (image === '/assets/share.jpg' ? [1200, 630] : []);
   const contents = header(info) + '\n' + body + '\n' + footer(info) + '\n' + tail;
   const symbols = [...new Set([...contents.matchAll(/<use href="#(ui-[^"]+)"/g)].map(match => match[1]))];
@@ -114,8 +113,6 @@ ${alternates}
 ${size.length ? `<meta property="og:image:width" content="${size[0]}"><meta property="og:image:height" content="${size[1]}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
-${fontPreloads}
-<link rel="stylesheet" href="${styles.fonts}">
 <link rel="stylesheet" href="${styles.main}">
 ${structured ? `<script type="application/ld+json">${jsonForHtml(structured)}</script>` : ''}
 ${scripts.map(src => `<script src="/${src}" defer></script>`).join('\n')}
