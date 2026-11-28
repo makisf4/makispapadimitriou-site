@@ -31,7 +31,8 @@ const labels = english ? {
   venue: 'Venue',
   network: 'Original broadcaster',
   episodes: 'Episodes',
-  synopsis: 'About the series',
+  synopsis: television ? 'About the series' : 'About the production',
+  duration: 'Running time',
   dates: 'Performance dates',
   premiere: 'Premiere',
   revival: 'Revival',
@@ -62,7 +63,8 @@ const labels = english ? {
   venue: 'Χώρος',
   network: 'Αρχική προβολή',
   episodes: 'Επεισόδια',
-  synopsis: 'Σχετικά με τη σειρά',
+  synopsis: television ? 'Σχετικά με τη σειρά' : 'Σχετικά με την παράσταση',
+  duration: 'Διάρκεια',
   dates: 'Ημερομηνίες παραστάσεων',
   premiere: 'Πρεμιέρα',
   revival: 'Επαναφορά',
@@ -171,7 +173,7 @@ if (play) {
     year.textContent = '(' + copy.year + ')';
     year.hidden = false;
   }
-  for (const key of ['author', 'sourceWork', 'director', 'venue', 'network', 'episodes', 'dates', 'premiere', 'revival', 'role']) {
+  for (const key of ['author', 'sourceWork', 'director', 'venue', 'network', 'episodes', 'dates', 'premiere', 'duration', 'revival', 'role']) {
     addFact(elements.facts, labels[key], copy[key]);
   }
 

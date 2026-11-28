@@ -429,7 +429,7 @@ html:has(.editorial-home) { scroll-behavior: auto; }
 
 .contact-page { display: flex; flex-direction: column; min-height: 100vh; }
 .contact-content { padding-block: clamp(2rem, 7vw, 5rem); }
-.contact-content h1 { font-size: clamp(2.35rem, 6vw, 4.5rem); letter-spacing: -.04em; }
+.contact-content h1 { font-size: clamp(1.85rem, 4.2vw, 3rem); letter-spacing: -.04em; }
 .contact-page .site-footer { margin-block-start: auto; }
 .contact-form { display: grid; gap: 1.2rem; max-width: 42rem; margin-block-start: 1.7rem; }
 .contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }

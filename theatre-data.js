@@ -1,4 +1,121 @@
 const theatreCatalogue = {
+  "baby-reindeer": {
+    "el": {
+      "title": "Μικρό Ταρανδάκι (Baby Reindeer)",
+      "year": "2025/26",
+      "author": "Richard Gadd",
+      "director": "Μάκης Παπαδημητρίου",
+      "venue": "Θέατρο Ιλίσια–Βολανάκης",
+      "premiere": "20 Οκτωβρίου 2025",
+      "duration": "75 λεπτά",
+      "synopsis": "Στον αυτοβιογραφικό μονόλογο του Richard Gadd, ένας επίδοξος κωμικός προσφέρει ένα τσάι σε μια πελάτισσα στο μπαρ όπου δουλεύει. Η γνωριμία τους εξελίσσεται σε επίμονη καταδίωξη. Ο Διονύσης Πιφέας ερμήνευσε τον μονόλογο στην πρώτη ελληνική παρουσίαση του έργου, σε μετάφραση και σκηνοθεσία του Μάκη Παπαδημητρίου.",
+      "cast": [
+        "Διονύσης Πιφέας"
+      ],
+      "crew": [
+        [
+          "Μετάφραση",
+          "Μάκης Παπαδημητρίου"
+        ],
+        [
+          "Κίνηση και βοηθός σκηνοθεσίας",
+          "Σεσίλ Μικρούτσικου"
+        ],
+        [
+          "Σκηνικά και κοστούμια",
+          "Άννα Ζούλια"
+        ],
+        [
+          "Φωτισμοί",
+          "Ιωάννα Αθανασίου, Τάσος Παλαιορούτας"
+        ],
+        [
+          "Μουσική",
+          "Σταύρος Γασπαράτος"
+        ],
+        [
+          "Φωνές",
+          "Ευαγγελία Καρακατσάνη, Στρατής Χατζησταματίου, Σεσίλ Μικρούτσικου, Κωνσταντίνα Μικρούτσικου, Στέργιος Μικρούτσικος, Αλεξάνδρα Μικρούτσικου, Κώστας Μάρης, Τόνια Μαράκη"
+        ],
+        [
+          "Φωτογραφία παράστασης",
+          "Δομνίκη Μητροπούλου"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Baby Reindeer",
+      "year": "2025/26",
+      "author": "Richard Gadd",
+      "director": "Makis Papadimitriou",
+      "venue": "Ilisia–Volanakis Theatre",
+      "premiere": "20 October 2025",
+      "duration": "75 minutes",
+      "synopsis": "In Richard Gadd’s autobiographical monologue, an aspiring comedian offers a customer a cup of tea at the bar where he works. The encounter turns into a sustained campaign of stalking. Dionysis Pifeas performed the monologue in its Greek premiere, translated and directed by Makis Papadimitriou.",
+      "cast": [
+        "Dionysis Pifeas"
+      ],
+      "crew": [
+        [
+          "Translation",
+          "Makis Papadimitriou"
+        ],
+        [
+          "Movement and assistant direction",
+          "Cécile Mikroutsikou"
+        ],
+        [
+          "Set and costume design",
+          "Anna Zoulia"
+        ],
+        [
+          "Lighting design",
+          "Ioanna Athanasiou, Tasos Palaioroutas"
+        ],
+        [
+          "Music",
+          "Stavros Gasparatos"
+        ],
+        [
+          "Voices",
+          "Evangelia Karakatsani, Stratis Chatzistamatiou, Cécile Mikroutsikou, Konstantina Mikroutsikou, Stergios Mikroutsikos, Alexandra Mikroutsikou, Kostas Maris, Tonia Maraki"
+        ],
+        [
+          "Production photography",
+          "Domniki Mitropoulou"
+        ]
+      ]
+    },
+    "production": {
+      "src": "assets/theatre-stills/baby-reindeer-production.webp",
+      "width": 1140,
+      "height": 644,
+      "thumbnail": "assets/work-thumbnails/theatre-baby-reindeer.webp",
+      "alt": {
+        "el": "Ο Διονύσης Πιφέας με κόκκινη μπλούζα κοιτάζει ψηλά",
+        "en": "Dionysis Pifeas looks up in a red shirt"
+      },
+      "credit": {
+        "el": "Φωτογραφία Δομνίκη Μητροπούλου",
+        "en": "Photo by Domniki Mitropoulou"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/theatre-stills/baby-reindeer-promo.webp",
+        "width": 900,
+        "height": 475,
+        "alt": {
+          "el": "Ένας άνδρας με κίτρινο παλτό σε κάθισμα λεωφορείου",
+          "en": "A man in a yellow coat sitting on a bus"
+        },
+        "credit": {
+          "el": "Προωθητικό υλικό της παράστασης",
+          "en": "Production publicity image"
+        }
+      }
+    ]
+  },
   "endgame": {
     "el": {
       "title": "Τέλος του Παιχνιδιού",
@@ -136,99 +253,6 @@ const theatreCatalogue = {
         }
       }
     ]
-  },
-  "cryptogams": {
-    "el": {
-      "title": "Κρυπτόγαμα",
-      "year": "2024",
-      "author": "Μιχάλης Αλμπάτης",
-      "director": "Νικαίτη Κοντούρη",
-      "venue": "Φεστιβάλ Αθηνών",
-      "cast": [
-        "Μάκης Παπαδημητρίου"
-      ],
-      "crew": [
-        [
-          "Σκηνικά",
-          "Κωνσταντίνος Ζαμάνης"
-        ],
-        [
-          "Κοστούμια",
-          "Κωνσταντίνος Ζαμάνης"
-        ],
-        [
-          "Μουσική",
-          "Αλέξανδρος Δράκος Κτιστάκης"
-        ],
-        [
-          "Φωτισμοί",
-          "Μελίνα Μάσχα"
-        ],
-        [
-          "Βοηθός σκηνοθεσίας",
-          "Δανάη Παπακωνσταντίνου"
-        ],
-        [
-          "Φωτογραφία",
-          "Εβίτα Σκουρλέτη"
-        ]
-      ]
-    },
-    "en": {
-      "title": "Cryptogama",
-      "year": "2024",
-      "author": "Michalis Albatis",
-      "director": "Nikaiti Kontouri",
-      "venue": "Athens Festival",
-      "cast": [
-        "Makis Papadimitriou"
-      ],
-      "crew": [
-        [
-          "Set design",
-          "Konstantinos Zamanis"
-        ],
-        [
-          "Costume design",
-          "Konstantinos Zamanis"
-        ],
-        [
-          "Music",
-          "Alexandros Drakos Ktistakis"
-        ],
-        [
-          "Lighting design",
-          "Melina Mascha"
-        ],
-        [
-          "Assistant director",
-          "Danai Papakonstantinou"
-        ],
-        [
-          "Photography",
-          "Evita Skourleti"
-        ]
-      ]
-    },
-    "production": {
-      "src": "assets/theatre-stills/cryptogams-production.jpg",
-      "width": 1200,
-      "height": 450,
-      "credit": {
-        "el": "Φωτογραφία: Εβίτα Σκουρλέτη",
-        "en": "Photo: Evita Skourleti"
-      },
-      "thumbnail": "assets/work-thumbnails/theatre-cryptogams.webp"
-    },
-    "portrait": {
-      "src": "assets/theatre-stills/cryptogams-portrait.jpg",
-      "width": 1200,
-      "height": 800,
-      "credit": {
-        "el": "Φωτογραφία: Εβίτα Σκουρλέτη",
-        "en": "Photo: Evita Skourleti"
-      }
-    }
   },
   "39-steps": {
     "el": {
@@ -519,6 +543,99 @@ const theatreCatalogue = {
       "credit": {
         "el": "Φωτογραφία: Γιώργος Καπλανίδης",
         "en": "Photo: Giorgos Kaplanidis"
+      }
+    }
+  },
+  "cryptogams": {
+    "el": {
+      "title": "Κρυπτόγαμα",
+      "year": "2024",
+      "author": "Μιχάλης Αλμπάτης",
+      "director": "Νικαίτη Κοντούρη",
+      "venue": "Φεστιβάλ Αθηνών",
+      "cast": [
+        "Μάκης Παπαδημητρίου"
+      ],
+      "crew": [
+        [
+          "Σκηνικά",
+          "Κωνσταντίνος Ζαμάνης"
+        ],
+        [
+          "Κοστούμια",
+          "Κωνσταντίνος Ζαμάνης"
+        ],
+        [
+          "Μουσική",
+          "Αλέξανδρος Δράκος Κτιστάκης"
+        ],
+        [
+          "Φωτισμοί",
+          "Μελίνα Μάσχα"
+        ],
+        [
+          "Βοηθός σκηνοθεσίας",
+          "Δανάη Παπακωνσταντίνου"
+        ],
+        [
+          "Φωτογραφία",
+          "Εβίτα Σκουρλέτη"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Cryptogama",
+      "year": "2024",
+      "author": "Michalis Albatis",
+      "director": "Nikaiti Kontouri",
+      "venue": "Athens Festival",
+      "cast": [
+        "Makis Papadimitriou"
+      ],
+      "crew": [
+        [
+          "Set design",
+          "Konstantinos Zamanis"
+        ],
+        [
+          "Costume design",
+          "Konstantinos Zamanis"
+        ],
+        [
+          "Music",
+          "Alexandros Drakos Ktistakis"
+        ],
+        [
+          "Lighting design",
+          "Melina Mascha"
+        ],
+        [
+          "Assistant director",
+          "Danai Papakonstantinou"
+        ],
+        [
+          "Photography",
+          "Evita Skourleti"
+        ]
+      ]
+    },
+    "production": {
+      "src": "assets/theatre-stills/cryptogams-production.jpg",
+      "width": 1200,
+      "height": 450,
+      "credit": {
+        "el": "Φωτογραφία: Εβίτα Σκουρλέτη",
+        "en": "Photo: Evita Skourleti"
+      },
+      "thumbnail": "assets/work-thumbnails/theatre-cryptogams.webp"
+    },
+    "portrait": {
+      "src": "assets/theatre-stills/cryptogams-portrait.jpg",
+      "width": 1200,
+      "height": 800,
+      "credit": {
+        "el": "Φωτογραφία: Εβίτα Σκουρλέτη",
+        "en": "Photo: Evita Skourleti"
       }
     }
   },
