@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/makis-papadimitriou-10thita.jpg">
   <title>Makis Papadimitriou — Actor and director</title>
   <link rel="stylesheet" href="fonts.css">
-  <link rel="stylesheet" href="style.css?v=category-bars">
+  <link rel="stylesheet" href="style.css?v=home-nav">
   <script src="portrait-viewer.js" defer></script>
 </head>
 <body class="editorial-home">
@@ -24,7 +24,8 @@
       <a href="bio-en.html">Biography</a>
       <a href="#headshots">Portrait</a>
     </nav>
-    <nav class="language-switch" aria-label="Language">
+    <nav class="language-switch" aria-label="Home and language">
+      <a class="header-home" aria-current="page" href="index-en.html">Home</a>
       <a href="index.html" lang="el" hreflang="el">Ελληνικά</a>
       <span lang="en" aria-current="true">English</span>
     </nav>
@@ -35,10 +36,31 @@
         <h1 id="artist-name">Makis Papadimitriou</h1>
         <p>Actor / Director</p>
       </div>
-      <figure class="editorial-still">
-        <img src="assets/film-stills/suntan.jpg" width="1500" height="999" alt="Makis Papadimitriou as Kostis on the beach in a still from Suntan" fetchpriority="high">
-        <figcaption><a href="film.html?title=suntan&amp;lang=en">Suntan (2016) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
-      </figure>
+      <div class="editorial-triptych" id="headshots">
+        <figure class="editorial-still editorial-still-utopolis">
+          <img src="assets/portfolio-previews/utopolis-480.webp"
+               srcset="assets/portfolio-previews/utopolis-480.webp 480w, assets/portfolio-previews/utopolis-960.webp 960w"
+               sizes="(max-width: 47rem) calc((100vw - 2rem) / 3), (max-width: 83rem) calc((100vw - 5rem) / 3), 26rem"
+               width="1500" height="843" alt="Makis Papadimitriou in the foreground in a still from Utopolis" decoding="async" fetchpriority="high">
+          <figcaption><a href="film.html?title=utopolis&amp;lang=en">Utopolis (2024) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
+        </figure>
+        <figure class="editorial-still editorial-still-suntan">
+          <img src="assets/portfolio-previews/suntan-480.webp"
+               srcset="assets/portfolio-previews/suntan-480.webp 480w, assets/portfolio-previews/suntan-960.webp 960w"
+               sizes="(max-width: 47rem) calc((100vw - 2rem) / 3), (max-width: 83rem) calc((100vw - 5rem) / 3), 26rem"
+               width="1138" height="766" alt="Makis Papadimitriou as Kostis, wearing a hat and a colourful towel in Suntan" decoding="async">
+          <figcaption><a href="film.html?title=suntan&amp;lang=en">Suntan (2016) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
+        </figure>
+        <figure class="editorial-portrait">
+          <a class="headshot-open" href="assets/makis-papadimitriou-10thita.jpg" data-headshot aria-label="Enlarge portrait">
+            <img src="assets/makis-papadimitriou-10thita.jpg" width="400" height="460" alt="Black-and-white portrait of Makis Papadimitriou" decoding="async">
+            <span class="headshot-expand"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-maximize-2"></use></svg></span>
+          </a>
+          <figcaption class="headshot-actions">
+            <a href="assets/makis-papadimitriou-10thita.jpg" download><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-download"></use></svg>Download photo</a>
+          </figcaption>
+        </figure>
+      </div>
     </section>
     <section class="editorial-intro shell" aria-labelledby="intro-heading">
       <div class="editorial-intro-copy">
@@ -47,17 +69,6 @@
         <p>While studying Physics at the University of Athens, he was admitted on scholarship in 1999 to the Drama School of the National Theatre of Greece, graduating with distinction in 2002. Since 2002 he has appeared in numerous theatre productions, feature films, short films and television series.</p>
         <a class="editorial-biography" href="bio-en.html">Full biography <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a>
       </div>
-      <figure class="editorial-portrait" id="headshots">
-        <div class="headshot-frame">
-          <a class="headshot-open" href="assets/makis-papadimitriou-10thita.jpg" data-headshot aria-label="Enlarge portrait">
-            <img src="assets/makis-papadimitriou-10thita.jpg" width="400" height="460" alt="Black-and-white portrait of Makis Papadimitriou" loading="lazy" decoding="async">
-            <span class="headshot-expand"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-maximize-2"></use></svg></span>
-          </a>
-        </div>
-        <figcaption class="headshot-actions">
-          <a href="assets/makis-papadimitriou-10thita.jpg" download><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-download"></use></svg>Download photo</a>
-        </figcaption>
-      </figure>
     </section>
     <section class="portfolio-work shell" id="work" aria-labelledby="work-heading">
       <h2 id="work-heading">Selected credits</h2>

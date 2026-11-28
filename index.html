@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/makis-papadimitriou-10thita.jpg">
   <title>Μάκης Παπαδημητρίου — Ηθοποιός και σκηνοθέτης</title>
   <link rel="stylesheet" href="fonts.css">
-  <link rel="stylesheet" href="style.css?v=category-bars">
+  <link rel="stylesheet" href="style.css?v=home-nav">
   <script src="portrait-viewer.js" defer></script>
 </head>
 <body class="editorial-home">
@@ -24,7 +24,8 @@
       <a href="bio.html">Βιογραφικό</a>
       <a href="#headshots">Πορτρέτο</a>
     </nav>
-    <nav class="language-switch" aria-label="Γλώσσα">
+    <nav class="language-switch" aria-label="Αρχική και γλώσσα">
+      <a class="header-home" aria-current="page" href="index.html">Αρχική</a>
       <span lang="el" aria-current="true">Ελληνικά</span>
       <a href="index-en.html" lang="en" hreflang="en">English</a>
     </nav>
@@ -35,10 +36,31 @@
         <h1 id="artist-name">Μάκης Παπαδημητρίου</h1>
         <p>Ηθοποιός / Σκηνοθέτης</p>
       </div>
-      <figure class="editorial-still">
-        <img src="assets/film-stills/suntan.jpg" width="1500" height="999" alt="Ο Μάκης Παπαδημητρίου ως Κωστής στην παραλία, σε καρέ από το Suntan" fetchpriority="high">
-        <figcaption><a href="film.html?title=suntan">Suntan (2016) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
-      </figure>
+      <div class="editorial-triptych" id="headshots">
+        <figure class="editorial-still editorial-still-utopolis">
+          <img src="assets/portfolio-previews/utopolis-480.webp"
+               srcset="assets/portfolio-previews/utopolis-480.webp 480w, assets/portfolio-previews/utopolis-960.webp 960w"
+               sizes="(max-width: 47rem) calc((100vw - 2rem) / 3), (max-width: 83rem) calc((100vw - 5rem) / 3), 26rem"
+               width="1500" height="843" alt="Ο Μάκης Παπαδημητρίου σε πρώτο πλάνο, σε καρέ από το Utopolis" decoding="async" fetchpriority="high">
+          <figcaption><a href="film.html?title=utopolis">Utopolis (2024) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
+        </figure>
+        <figure class="editorial-still editorial-still-suntan">
+          <img src="assets/portfolio-previews/suntan-480.webp"
+               srcset="assets/portfolio-previews/suntan-480.webp 480w, assets/portfolio-previews/suntan-960.webp 960w"
+               sizes="(max-width: 47rem) calc((100vw - 2rem) / 3), (max-width: 83rem) calc((100vw - 5rem) / 3), 26rem"
+               width="1138" height="766" alt="Ο Μάκης Παπαδημητρίου ως Κωστής με καπέλο και πολύχρωμη πετσέτα στο Suntan" decoding="async">
+          <figcaption><a href="film.html?title=suntan">Suntan (2016) <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a></figcaption>
+        </figure>
+        <figure class="editorial-portrait">
+          <a class="headshot-open" href="assets/makis-papadimitriou-10thita.jpg" data-headshot aria-label="Μεγέθυνση πορτρέτου">
+            <img src="assets/makis-papadimitriou-10thita.jpg" width="400" height="460" alt="Ασπρόμαυρο πορτρέτο του Μάκη Παπαδημητρίου" decoding="async">
+            <span class="headshot-expand"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-maximize-2"></use></svg></span>
+          </a>
+          <figcaption class="headshot-actions">
+            <a href="assets/makis-papadimitriou-10thita.jpg" download><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-download"></use></svg>Λήψη φωτογραφίας</a>
+          </figcaption>
+        </figure>
+      </div>
     </section>
     <section class="editorial-intro shell" aria-labelledby="intro-heading">
       <div class="editorial-intro-copy">
@@ -47,17 +69,6 @@
         <p>Ενώ σπούδαζε στο Πανεπιστήμιο Αθηνών στο τμήμα Φυσικής, πέρασε με υποτροφία το 1999 - και τελείωσε αριστούχος το 2002 - στην δραματική σχολή του Εθνικού Θεάτρου. Έχει συμμετάσχει σε πολλές θεατρικές παραστάσεις, κινηματογραφικές ταινίες και τηλεοπτικές σειρές από το 2002.</p>
         <a class="editorial-biography" href="bio.html">Πλήρες βιογραφικό <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-arrow-up-right"></use></svg></a>
       </div>
-      <figure class="editorial-portrait" id="headshots">
-        <div class="headshot-frame">
-          <a class="headshot-open" href="assets/makis-papadimitriou-10thita.jpg" data-headshot aria-label="Μεγέθυνση πορτρέτου">
-            <img src="assets/makis-papadimitriou-10thita.jpg" width="400" height="460" alt="Ασπρόμαυρο πορτρέτο του Μάκη Παπαδημητρίου" loading="lazy" decoding="async">
-            <span class="headshot-expand"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-maximize-2"></use></svg></span>
-          </a>
-        </div>
-        <figcaption class="headshot-actions">
-          <a href="assets/makis-papadimitriou-10thita.jpg" download><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#ui-download"></use></svg>Λήψη φωτογραφίας</a>
-        </figcaption>
-      </figure>
     </section>
     <section class="portfolio-work shell" id="work" aria-labelledby="work-heading">
       <h2 id="work-heading">Επιλεγμένα έργα</h2>

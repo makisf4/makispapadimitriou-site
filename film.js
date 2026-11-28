@@ -14,7 +14,7 @@ const labels = english ? {
   viewImdb: 'View on IMDb',
   source: 'Source',
   navigation: 'Main navigation',
-  language: 'Language',
+  language: 'Home and language',
   skip: 'Skip to content',
   categoryHome: 'Home',
   menu: 'Main menu',
@@ -41,7 +41,7 @@ const labels = english ? {
   viewImdb: 'Προβολή στο IMDb',
   source: 'Πηγή',
   navigation: 'Κύρια πλοήγηση',
-  language: 'Γλώσσα',
+  language: 'Αρχική και γλώσσα',
   skip: 'Μετάβαση στο περιεχόμενο',
   categoryHome: 'Αρχική',
   menu: 'Αρχικό μενού',
@@ -108,6 +108,8 @@ setText('skip-link', labels.skip);
 setText('film-cinema', labels.cinema);
 setText('footer-home', labels.menu);
 elements['footer-home'].href = english ? 'index-en.html' : 'index.html';
+setText('header-home', labels.categoryHome);
+elements['header-home'].href = elements['footer-home'].href;
 setText('film-category-home', labels.categoryHome);
 elements['film-category-home'].href = cinemaUrl;
 elements['film-category-home'].setAttribute('aria-label', `${labels.cinema} · ${labels.categoryHome}`);

@@ -32,6 +32,13 @@ h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; }
 .main-navigation [aria-current] { color: var(--accent); text-decoration-color: currentColor; }
 .masthead .language-switch { margin-inline-start: auto; color: var(--muted); font-size: .9rem; }
 .language-switch [aria-current] { color: var(--accent); font-weight: 700; }
+.language-switch .header-home { font-weight: 650; color: var(--accent); }
+.language-switch .header-home::after {
+  content: "";
+  height: 1em;
+  margin-inline-start: clamp(.6rem, 1vw, .9rem);
+  border-inline-end: 1px solid var(--line);
+}
 
 .eyebrow { display: flex; align-items: center; gap: .7rem; color: var(--accent); letter-spacing: .085em; text-transform: uppercase; font: 500 .81rem/1.4 var(--mono); }
 .eyebrow span { width: 1.5rem; height: 1px; background: currentColor; }
@@ -349,39 +356,47 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-.editorial-still img {
+.editorial-triptych {
+  --portrait-ratio: .806667;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line);
+  scroll-margin-block-start: 1rem;
+}
+.editorial-triptych figure { display: grid; grid-template-rows: auto 1fr; }
+.editorial-triptych img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 2.42;
+  aspect-ratio: var(--portrait-ratio);
   object-fit: cover;
-  object-position: center 36%;
   background: var(--surface);
 }
-.editorial-still figcaption {
+.editorial-still-utopolis img { object-position: 56% center; }
+.editorial-still-suntan img { object-position: 63% center; }
+.editorial-triptych figcaption {
   display: flex;
-  justify-content: end;
-  border-bottom: 1px solid var(--line);
-  color: var(--muted);
-  font-size: .8rem;
+  justify-content: center;
+  align-items: start;
+  padding-inline: .22rem;
+  text-align: center;
 }
-.editorial-still a {
-  display: flex;
+.editorial-triptych figcaption a {
+  display: inline-flex;
+  justify-content: center;
   align-items: center;
-  gap: .45rem;
+  column-gap: .4rem;
   min-height: 2.75rem;
+  font-size: .8rem;
   text-decoration-color: transparent;
 }
-.editorial-still a:hover { text-decoration-color: currentColor; }
+.editorial-still figcaption a { color: var(--muted); }
+.editorial-triptych figcaption a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 
 .editorial-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 37rem) minmax(0, 19rem);
-  justify-content: space-between;
-  align-items: start;
-  gap: 1.6rem clamp(2rem, 7vw, 7rem);
   padding: clamp(2.4rem, 6vw, 5.5rem) clamp(0rem, 5vw, 5.25rem);
 }
+.editorial-intro-copy { max-width: 66ch; }
 .editorial-intro h2, .portfolio-work h2 {
   font-size: clamp(2rem, 4.15vw, 3.4rem);
   letter-spacing: -.04em;
@@ -401,9 +416,6 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   color: var(--accent);
   font-weight: 650;
 }
-.editorial-portrait img { max-width: 100%; }
-.editorial-portrait .headshot-frame { padding: 0; }
-.editorial-portrait .headshot-actions { border-bottom: 1px solid var(--line); }
 
 .portfolio-work { padding-block: 0 clamp(2.5rem, 5vw, 4.5rem); }
 .portfolio-work h2 { margin-bottom: 1.35rem; }
@@ -429,13 +441,12 @@ html:has(.editorial-home) { scroll-behavior: auto; }
   .editorial-home .shell { width: calc(100% - 2rem); }
   .editorial-header { flex-wrap: wrap; }
   .editorial-header a, .editorial-header [aria-current] { min-height: 2.75rem; }
-  .editorial-still img { aspect-ratio: 1.52; }
-  .editorial-intro { padding-inline: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 11rem); }
+  .editorial-triptych { --portrait-ratio: .65; }
+  .editorial-intro { padding-inline: 0; }
 }
 
 @media (max-width: 32rem) {
   .editorial-header { gap: 0 .6rem; font-size: .8rem; }
   .editorial-header nav { column-gap: .75rem; }
-  .editorial-intro { grid-template-columns: minmax(0, 1fr); }
-  .editorial-portrait { max-width: 18rem; }
+  .editorial-triptych figcaption a { font-size: .74rem; column-gap: .2rem; }
 }

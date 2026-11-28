@@ -14,7 +14,7 @@ const labels = english ? {
   name: 'Makis Papadimitriou',
   skip: 'Skip to content',
   navigation: 'Main navigation',
-  language: 'Language',
+  language: 'Home and language',
   categoryHome: 'Home',
   menu: 'Main menu',
   cinema: 'Cinema',
@@ -44,7 +44,7 @@ const labels = english ? {
   name: 'Μάκης Παπαδημητρίου',
   skip: 'Μετάβαση στο περιεχόμενο',
   navigation: 'Κύρια πλοήγηση',
-  language: 'Γλώσσα',
+  language: 'Αρχική και γλώσσα',
   categoryHome: 'Αρχική',
   menu: 'Αρχικό μενού',
   cinema: 'Σινεμά',
@@ -137,6 +137,8 @@ elements['category-home'].href = categoryUrl;
 elements['category-home'].setAttribute('aria-label', labels[category] + ' · ' + labels.categoryHome);
 elements['footer-home'].textContent = labels.menu;
 elements['footer-home'].href = 'index' + suffix + '.html';
+elements['header-home'].textContent = labels.categoryHome;
+elements['header-home'].href = elements['footer-home'].href;
 for (const [code, name] of [['el', 'Ελληνικά'], ['en', 'English']]) {
   const active = code === language;
   const option = document.createElement(active ? 'span' : 'a');
