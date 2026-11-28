@@ -1,10 +1,21 @@
-const siteContact = 'https://makispapadimitriou.com/contact';
+const siteRoot = 'https://makispapadimitriou.com';
 const dailyMessageLimit = 25;
+
+function jsonResponse(value) {
+  return ContentService.createTextOutput(JSON.stringify(value)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet() {
+  return jsonResponse({ protocol: 'contact-v1' });
+}
 
 function doPost(event) {
   const fields = event?.parameter || {};
   const greek = fields.language === 'el';
-  if (fields.website) return contactResponse(greek, 'sent');
+  const respond = status => fields.response === 'json'
+    ? jsonResponse({ status })
+    : contactResponse(greek, status);
+  if (fields.website) return respond('sent');
 
   const name = String(fields.name || '').trim();
   const email = String(fields.email || '').trim();
@@ -12,11 +23,11 @@ function doPost(event) {
   const replyAddress = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/;
   if (!name || name.length > 120 || email.length > 254 || !replyAddress.test(email) ||
       !message || message.length > 5000) {
-    return contactResponse(greek, 'invalid');
+    return respond('invalid');
   }
 
   const lock = LockService.getScriptLock();
-  if (!lock.tryLock(5000)) return contactResponse(greek, 'retry');
+  if (!lock.tryLock(5000)) return respond('retry');
   try {
     const properties = PropertiesService.getScriptProperties();
     const recipient = properties.getProperty('CONTACT_RECIPIENT') || Session.getEffectiveUser().getEmail();
@@ -26,7 +37,7 @@ function doPost(event) {
       : 0;
 
     if (!recipient || sent >= dailyMessageLimit || MailApp.getRemainingDailyQuota() < 1) {
-      return contactResponse(greek, 'retry');
+      return respond('retry');
     }
 
     MailApp.sendEmail({
@@ -40,10 +51,10 @@ function doPost(event) {
       CONTACT_SENT_DATE: date,
       CONTACT_SENT_COUNT: String(sent + 1),
     });
-    return contactResponse(greek, 'sent');
+    return respond('sent');
   } catch (error) {
     console.error('Contact delivery failed.');
-    return contactResponse(greek, 'retry');
+    return respond('retry');
   } finally {
     lock.releaseLock();
   }
@@ -59,7 +70,7 @@ function contactResponse(greek, status) {
     invalid: 'Check the form fields and try again.',
     retry: 'Your message could not be sent. Please try again later.',
   };
-  const url = siteContact + (greek ? '' : '-en') + '.html';
+  const url = siteRoot + (greek ? '/el/contact/' : '/en/contact/');
   const link = greek ? 'Επιστροφή στην επικοινωνία' : 'Back to contact';
 
   return HtmlService.createHtmlOutput(
