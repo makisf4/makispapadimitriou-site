@@ -14,7 +14,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'dist');
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output);
-for (const name of ['assets', 'favicon.ico', '.nojekyll', 'CNAME']) {
+for (const name of ['assets', 'favicon.ico', '.nojekyll', 'CNAME', 'googleca3e4b55eb309e5b.html']) {
   cpSync(join(root, name), join(output, name), { recursive: true });
 }
 for (const name of ['portrait-viewer.js', 'detail-navigation.js', 'contact.js']) {
