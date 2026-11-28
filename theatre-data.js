@@ -1,106 +1,4 @@
 const theatreCatalogue = {
-  "baby-reindeer": {
-    "el": {
-      "title": "Μικρό Ταρανδάκι (Baby Reindeer)",
-      "year": "2025/26",
-      "author": "Richard Gadd",
-      "director": "Μάκης Παπαδημητρίου",
-      "venue": "Θέατρο Ιλίσια–Βολανάκης",
-      "premiere": "20 Οκτωβρίου 2025",
-      "duration": "75 λεπτά",
-      "synopsis": "Στον αυτοβιογραφικό μονόλογο του Richard Gadd, ένας επίδοξος κωμικός προσφέρει ένα τσάι σε μια πελάτισσα στο μπαρ όπου δουλεύει. Η γνωριμία τους εξελίσσεται σε επίμονη καταδίωξη. Ο Διονύσης Πιφέας ερμήνευσε τον μονόλογο στην πρώτη ελληνική παρουσίαση του έργου, σε μετάφραση και σκηνοθεσία του Μάκη Παπαδημητρίου.",
-      "cast": [
-        "Διονύσης Πιφέας"
-      ],
-      "crew": [
-        [
-          "Μετάφραση",
-          "Μάκης Παπαδημητρίου"
-        ],
-        [
-          "Κίνηση και βοηθός σκηνοθεσίας",
-          "Σεσίλ Μικρούτσικου"
-        ],
-        [
-          "Σκηνικά και κοστούμια",
-          "Άννα Ζούλια"
-        ],
-        [
-          "Φωτισμοί",
-          "Ιωάννα Αθανασίου, Τάσος Παλαιορούτας"
-        ],
-        [
-          "Μουσική",
-          "Σταύρος Γασπαράτος"
-        ],
-        [
-          "Φωνές",
-          "Ευαγγελία Καρακατσάνη, Στρατής Χατζησταματίου, Σεσίλ Μικρούτσικου, Κωνσταντίνα Μικρούτσικου, Στέργιος Μικρούτσικος, Αλεξάνδρα Μικρούτσικου, Κώστας Μάρης, Τόνια Μαράκη"
-        ],
-        [
-          "Φωτογραφία παράστασης",
-          "Δομνίκη Μητροπούλου"
-        ]
-      ]
-    },
-    "en": {
-      "title": "Baby Reindeer",
-      "year": "2025/26",
-      "author": "Richard Gadd",
-      "director": "Makis Papadimitriou",
-      "venue": "Ilisia–Volanakis Theatre",
-      "premiere": "20 October 2025",
-      "duration": "75 minutes",
-      "synopsis": "In Richard Gadd’s autobiographical monologue, an aspiring comedian offers a customer a cup of tea at the bar where he works. The encounter turns into a sustained campaign of stalking. Dionysis Pifeas performed the monologue in its Greek premiere, translated and directed by Makis Papadimitriou.",
-      "cast": [
-        "Dionysis Pifeas"
-      ],
-      "crew": [
-        [
-          "Translation",
-          "Makis Papadimitriou"
-        ],
-        [
-          "Movement and assistant direction",
-          "Cécile Mikroutsikou"
-        ],
-        [
-          "Set and costume design",
-          "Anna Zoulia"
-        ],
-        [
-          "Lighting design",
-          "Ioanna Athanasiou, Tasos Palaioroutas"
-        ],
-        [
-          "Music",
-          "Stavros Gasparatos"
-        ],
-        [
-          "Voices",
-          "Evangelia Karakatsani, Stratis Chatzistamatiou, Cécile Mikroutsikou, Konstantina Mikroutsikou, Stergios Mikroutsikos, Alexandra Mikroutsikou, Kostas Maris, Tonia Maraki"
-        ],
-        [
-          "Production photography",
-          "Domniki Mitropoulou"
-        ]
-      ]
-    },
-    "production": {
-      "src": "assets/theatre-stills/baby-reindeer-production.webp",
-      "width": 1140,
-      "height": 644,
-      "thumbnail": "assets/work-thumbnails/theatre-baby-reindeer.webp",
-      "alt": {
-        "el": "Ο Διονύσης Πιφέας με κόκκινη μπλούζα κοιτάζει ψηλά",
-        "en": "Dionysis Pifeas looks up in a red shirt"
-      },
-      "credit": {
-        "el": "Φωτογραφία Δομνίκη Μητροπούλου",
-        "en": "Photo by Domniki Mitropoulou"
-      }
-    }
-  },
   "endgame": {
     "el": {
       "title": "Τέλος του Παιχνιδιού",
@@ -238,6 +136,108 @@ const theatreCatalogue = {
         }
       }
     ]
+  },
+  "baby-reindeer": {
+    "el": {
+      "title": "Μικρό Ταρανδάκι (Baby Reindeer)",
+      "year": "2025/26",
+      "author": "Richard Gadd",
+      "director": "Μάκης Παπαδημητρίου",
+      "venue": "Θέατρο Ιλίσια–Βολανάκης",
+      "premiere": "20 Οκτωβρίου 2025",
+      "duration": "75 λεπτά",
+      "synopsis": "Στον αυτοβιογραφικό μονόλογο του Richard Gadd, ένας επίδοξος κωμικός προσφέρει ένα τσάι σε μια πελάτισσα στο μπαρ όπου δουλεύει. Η γνωριμία τους εξελίσσεται σε επίμονη καταδίωξη. Ο Διονύσης Πιφέας ερμήνευσε τον μονόλογο στην πρώτη ελληνική παρουσίαση του έργου, σε μετάφραση και σκηνοθεσία του Μάκη Παπαδημητρίου.",
+      "cast": [
+        "Διονύσης Πιφέας"
+      ],
+      "crew": [
+        [
+          "Μετάφραση",
+          "Μάκης Παπαδημητρίου"
+        ],
+        [
+          "Κίνηση και βοηθός σκηνοθεσίας",
+          "Σεσίλ Μικρούτσικου"
+        ],
+        [
+          "Σκηνικά και κοστούμια",
+          "Άννα Ζούλια"
+        ],
+        [
+          "Φωτισμοί",
+          "Ιωάννα Αθανασίου, Τάσος Παλαιορούτας"
+        ],
+        [
+          "Μουσική",
+          "Σταύρος Γασπαράτος"
+        ],
+        [
+          "Φωνές",
+          "Ευαγγελία Καρακατσάνη, Στρατής Χατζησταματίου, Σεσίλ Μικρούτσικου, Κωνσταντίνα Μικρούτσικου, Στέργιος Μικρούτσικος, Αλεξάνδρα Μικρούτσικου, Κώστας Μάρης, Τόνια Μαράκη"
+        ],
+        [
+          "Φωτογραφία παράστασης",
+          "Δομνίκη Μητροπούλου"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Baby Reindeer",
+      "year": "2025/26",
+      "author": "Richard Gadd",
+      "director": "Makis Papadimitriou",
+      "venue": "Ilisia–Volanakis Theatre",
+      "premiere": "20 October 2025",
+      "duration": "75 minutes",
+      "synopsis": "In Richard Gadd’s autobiographical monologue, an aspiring comedian offers a customer a cup of tea at the bar where he works. The encounter turns into a sustained campaign of stalking. Dionysis Pifeas performed the monologue in its Greek premiere, translated and directed by Makis Papadimitriou.",
+      "cast": [
+        "Dionysis Pifeas"
+      ],
+      "crew": [
+        [
+          "Translation",
+          "Makis Papadimitriou"
+        ],
+        [
+          "Movement and assistant direction",
+          "Cécile Mikroutsikou"
+        ],
+        [
+          "Set and costume design",
+          "Anna Zoulia"
+        ],
+        [
+          "Lighting design",
+          "Ioanna Athanasiou, Tasos Palaioroutas"
+        ],
+        [
+          "Music",
+          "Stavros Gasparatos"
+        ],
+        [
+          "Voices",
+          "Evangelia Karakatsani, Stratis Chatzistamatiou, Cécile Mikroutsikou, Konstantina Mikroutsikou, Stergios Mikroutsikos, Alexandra Mikroutsikou, Kostas Maris, Tonia Maraki"
+        ],
+        [
+          "Production photography",
+          "Domniki Mitropoulou"
+        ]
+      ]
+    },
+    "production": {
+      "src": "assets/theatre-stills/baby-reindeer-production.webp",
+      "width": 1140,
+      "height": 644,
+      "thumbnail": "assets/work-thumbnails/theatre-baby-reindeer.webp",
+      "alt": {
+        "el": "Ο Διονύσης Πιφέας με κόκκινη μπλούζα κοιτάζει ψηλά",
+        "en": "Dionysis Pifeas looks up in a red shirt"
+      },
+      "credit": {
+        "el": "Φωτογραφία Δομνίκη Μητροπούλου",
+        "en": "Photo by Domniki Mitropoulou"
+      }
+    }
   },
   "39-steps": {
     "el": {
