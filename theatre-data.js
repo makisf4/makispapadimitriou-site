@@ -99,22 +99,7 @@ const theatreCatalogue = {
         "el": "Φωτογραφία Δομνίκη Μητροπούλου",
         "en": "Photo by Domniki Mitropoulou"
       }
-    },
-    "gallery": [
-      {
-        "src": "assets/theatre-stills/baby-reindeer-promo.webp",
-        "width": 900,
-        "height": 475,
-        "alt": {
-          "el": "Ένας άνδρας με κίτρινο παλτό σε κάθισμα λεωφορείου",
-          "en": "A man in a yellow coat sitting on a bus"
-        },
-        "credit": {
-          "el": "Προωθητικό υλικό της παράστασης",
-          "en": "Production publicity image"
-        }
-      }
-    ]
+    }
   },
   "endgame": {
     "el": {
