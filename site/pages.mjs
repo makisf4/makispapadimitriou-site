@@ -4,7 +4,13 @@ import { absolute, copy, escapeHtml as esc, icon } from './layout.mjs';
 
 const originals = JSON.parse(readFileSync(new URL('./content/pages.json', import.meta.url), 'utf8'));
 const imdb = 'https://www.imdb.com/name/nm2810482/';
-const highlights = [['cinema', 'suntan'], ['cinema', 'utopolis'], ['theatre', 'endgame'], ['television', 'paralia']];
+const highlights = [
+  ['cinema', 'suntan'],
+  ['cinema', 'utopolis'],
+  ['theatre', 'endgame'],
+  ['theatre', 'stones'],
+  ['television', 'paralia'],
+];
 const rootAssets = html => html.replaceAll(/(?<=["\s])assets\//g, '/assets/');
 
 function person(lang) {
