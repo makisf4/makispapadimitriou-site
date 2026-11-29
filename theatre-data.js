@@ -4404,6 +4404,74 @@ const theatreCatalogue = {
       ]
     }
   },
+  "o-agleoras": {
+    "el": {
+      "title": "Ο αγλέορας και οι φίλοι της Ευριδίκης Μπόντυ",
+      "year": "2006",
+      "author": "Παναγιώτης Λάρκου",
+      "director": "Παναγιώτης Λάρκου",
+      "venue": "Θέατρο Αμόρε",
+      "dates": "18–28 Μαΐου 2006",
+      "role": "Το κόκκινο μανιτάρι",
+      "cast": [
+        "Μάκης Παπαδημητρίου",
+        "Παντελής Δεντάκης",
+        "Χρήστος Μαλάκης",
+        "Δημήτρης Ντάσκας"
+      ],
+      "crew": [
+        [
+          "Σκηνικά και κοστούμια",
+          "Γκάυ Στεφάνου"
+        ],
+        [
+          "Φωτισμοί",
+          "Χρήστος Τσαμπάς"
+        ],
+        [
+          "Χορογραφία",
+          "Σεσίλ Μικρούτσικου"
+        ],
+        [
+          "Μουσική",
+          "Χρήστος Θηβαίος"
+        ]
+      ]
+    },
+    "en": {
+      "title": "O Agleoras and the Friends of Eurydice Bonty",
+      "year": "2006",
+      "author": "Panayiotis Larkou",
+      "director": "Panayiotis Larkou",
+      "venue": "Amore Theatre",
+      "dates": "18–28 May 2006",
+      "role": "The red mushroom",
+      "cast": [
+        "Makis Papadimitriou",
+        "Pantelis Dentakis",
+        "Christos Malakis",
+        "Dimitris Daskas"
+      ],
+      "crew": [
+        [
+          "Set and costume design",
+          "Guy Stefanou"
+        ],
+        [
+          "Lighting design",
+          "Christos Tsampas"
+        ],
+        [
+          "Choreography",
+          "Cécile Mikroutsikou"
+        ],
+        [
+          "Music",
+          "Christos Thivaios"
+        ]
+      ]
+    }
+  },
   "7-richter": {
     "el": {
       "title": "7 Ρίχτερ",
