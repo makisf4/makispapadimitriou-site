@@ -120,6 +120,7 @@ ${scripts.map(src => `<script src="/${src}" defer></script>`).join('\n')}
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
 ${contents}
 ${symbols.length ? `<svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">${symbols.map(name => icons[name]).join('')}</svg>` : ''}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4351494879c44a3d85df70d19639f7a6"}'></script>
 </body>
 </html>
 `;
